@@ -30,6 +30,9 @@ Detection results for test set with yolox_x:  [link](https://pan.baidu.com/s/1vx
  Please refer to [TrackEval](https://github.com/JonathonLuiten/TrackEval) for the evaluation of tracking results.
 
 
+## Visualization:
+
+[demo_video](https://github.com/yiding-wang1/RGBT-MOT/releases/download/videos/RGBT_SORT_en.mp4)
 
 ## Acknowledgments:
 
