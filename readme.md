@@ -32,7 +32,8 @@ Detection results for test set with yolox_x:  [link](https://pan.baidu.com/s/1vx
 
 ## Visualization:
 
-[demo_video](https://github.com/yiding-wang1/RGBT-MOT/releases/download/videos/RGBT_SORT_en.mp4)
+The tracking results are shown in [demo_video1](https://github.com/yiding-wang1/RGBT-MOT/releases/download/videos/RGBT_SORT_en.mp4).
+A comparison with the baseline algorithm is shown in [demo_video2](https://github.com/yiding-wang1/RGBT-MOT/releases/download/videos/StrongSORT_vs_RGBT_SORT_en.mp4).
 
 ## Acknowledgments:
 
