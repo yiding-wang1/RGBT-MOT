@@ -32,8 +32,17 @@ Detection results for test set with yolox_x:  [link](https://pan.baidu.com/s/1vx
 
 ## Visualization:
 
-- [Video 1 — Comparison between StrongSORT and RGBT-SORT](https://github.com/yiding-wang1/RGBT-MOT/releases/download/videos/StrongSORT_vs_RGBT_SORT_en.mp4)
-- [Video 2 — Tracking results of RGBT-SORT](https://github.com/yiding-wang1/RGBT-MOT/releases/download/videos/RGBT_SORT_en.mp4)
+### Video 1 — Comparison between StrongSORT and RGBT-SORT
+
+https://github.com/user-attachments/assets/ea337108-32ee-4ec4-b9b9-4d735e34418c
+
+[Download original video](https://github.com/yiding-wang1/RGBT-MOT/releases/download/videos/StrongSORT_vs_RGBT_SORT_en.mp4)
+
+### Video 2 — Tracking results of RGBT-SORT
+
+https://github.com/user-attachments/assets/fc386914-f48d-4fdf-aa3c-0061117f2c8d
+
+[Download original video](https://github.com/yiding-wang1/RGBT-MOT/releases/download/videos/RGBT_SORT_en.mp4)
 
 ## Acknowledgments:
 
